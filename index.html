@@ -4,10 +4,33 @@
     <base target="_top">
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>เว็บแอป</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        iframe {
+            display: block;
+            width: 100%;
+            height: 100vh; /* รองรับเบราว์เซอร์ทั่วไป */
+            height: 100dvh; /* ปรับตามความสูงจริงบนจอมือถือ */
+            border: 0;
+        }
+    </style>
 </head>
 <body>
-    <iframe style="width: 100%; height: 100vh;" scrolling="yes" src="https://script.google.com/macros/s/AKfycbzWHUDYDw-x8EbCFRHXa11a7IdoRmdWeNVUUcJkywMJHWBrcfX8zCH6_6aUmD0OaEgasg/exec" frameborder="0"></iframe>
+    <iframe
+        src="https://script.google.com/macros/s/AKfycbzWHUDYDw-x8EbCFRHXa11a7IdoRmdWeNVUUcJkywMJHWBrcfX8zCH6_6aUmD0OaEgasg/exec"
+        allow="geolocation"
+        loading="eager">
+    </iframe>
 </body>
 </html>
